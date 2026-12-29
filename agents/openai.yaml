@@ -1,0 +1,15 @@
+interface:
+  display_name: Women’s Footwear Fanpage
+  short_description: Tạo bài ảnh, caption, lịch đăng và chăm sóc khách
+  default_prompt: Dùng $womens-footwear-fanpage tạo 10 bài từ ảnh giày của tôi, mỗi
+    bài có ảnh riêng, caption, lịch đăng chi tiết, mẫu reply bình luận, inbox và luồng
+    tự động chăm sóc khách.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
