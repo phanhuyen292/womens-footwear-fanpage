@@ -1,9 +1,10 @@
 interface:
   display_name: Women’s Footwear Fanpage
   short_description: Tạo bài ảnh, caption, lịch đăng và chăm sóc khách
-  default_prompt: Dùng $womens-footwear-fanpage tạo 10 bài từ ảnh giày của tôi, mỗi
-    bài có ảnh riêng, caption, lịch đăng chi tiết, mẫu reply bình luận, inbox và luồng
-    tự động chăm sóc khách.
+  default_prompt: Từ ảnh sản phẩm giày mình gửi, hãy tạo trọn bộ kế hoạch Fanpage
+    7 ngày (5 bài chính + 2 ngày Story/đo lường), mỗi bài chính có 1 ảnh sản phẩm
+    riêng giữ đúng mẫu thật, caption sạch, lịch đăng vận hành chi tiết, mẫu reply
+    bình luận, tin nhắn riêng và luồng tự động chăm sóc khách hàng.
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:
