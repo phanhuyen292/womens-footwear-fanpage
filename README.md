@@ -22,16 +22,22 @@ Skill hỗ trợ chủ shop giày dép nữ xây dựng và vận hành nội du
 | `agents/openai.yaml` | Cấu hình hiển thị skill |
 | `assets/icon.svg` | Biểu tượng skill |
 
-## Cách sử dụng
+## Cách sử dụng theo từng nền tảng AI
 
-1. Nạp thư mục skill vào môi trường hỗ trợ Agent Skills.
-2. Cung cấp ảnh sản phẩm thật và thông tin shop đã xác nhận.
+- **MausBot / OpenMausBot / Codex / Claude Code / Manus:** Nạp nguyên thư mục skill hoặc nhập trực tiếp từ đường dẫn kho GitHub (tự động nhận đủ `SKILL.md` và thư mục `references/`).
+- **Claude.ai (Projects) / ChatGPT (Custom GPT):** Tải lên `SKILL.md` cùng 3 tệp trong `references/` để đủ toàn bộ bảng mẫu. Lưu ý: nếu tài khoản chưa có công cụ tạo ảnh (như Claude web bản thường), skill sẽ tự chuyển sang chế độ trả **ảnh gốc đề xuất + prompt ảnh chuẩn** ở trạng thái `CHỜ TẠO ẢNH (THIẾU CÔNG CỤ)`.
+- **Mẹo chạy mượt lần đầu:** Bắt đầu với 1–3 mẫu giày thật và gói **7 ngày (5 bài chính + 2 ngày Story/đo lường)** trước khi mở rộng sang 14 hoặc 30 ngày.
+
+### Quy trình 4 bước
+
+1. Nạp skill vào nền tảng AI đang dùng.
+2. Tải ảnh sản phẩm thật và thông tin shop đã xác nhận (tên mẫu, giá, size, chất liệu, chính sách nếu có).
 3. Mô tả mục tiêu, số ngày và loại nội dung cần tạo.
-4. Kiểm duyệt nội dung và hình ảnh trước khi đăng.
+4. Kiểm duyệt nội dung và đối chiếu từng ảnh trước khi đăng.
 
 Ví dụ yêu cầu:
 
-> Dựa trên ảnh sản phẩm mình tải lên, tạo tuyến nội dung Fanpage 7 ngày cho shop giày nữ gồm lịch đăng, caption, CTA, visual sử dụng đúng mẫu và mẫu trả lời khách hàng.
+> Dựa trên ảnh sản phẩm mình tải lên, tạo tuyến nội dung Fanpage 7 ngày (5 bài chính + 2 ngày Story/đo lường) cho shop giày nữ gồm lịch đăng, caption sạch, CTA, 1 ảnh hoàn chỉnh riêng cho từng bài giữ đúng mẫu thật và bộ mẫu trả lời khách hàng.
 
 ## Lưu ý
 
